@@ -14,25 +14,25 @@ function Footer() {
     }, []);
 
     return (
-        <div className='footer'>
-            <div className='socialMedia'>
-            <a href="https://www.linkedin.com/in/nimal-padmanabhan/" target="_blank" rel="noopener noreferrer">
+        <footer className='footer'>
+            <div className='socialMedia' aria-label='Social links'>
+            <a href="https://www.linkedin.com/in/nimal-padmanabhan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                         <LinkedInIcon />
                     </a>
-                    <a href="mailto:npadmana015@gmail.com" target="_blank" rel="noopener noreferrer">
+                    <a href="mailto:nimalpadmanabhan61@gmail.com" aria-label="Email">
                         <EmailIcon />
                     </a>
-                    <a href="https://github.com/PadNim14"target="_blank" rel="noopener noreferrer">
+                    <a href="https://github.com/PadNim14" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <GitHubIcon />
                     </a>
-                    <a href='https://www.youtube.com/channel/UCj3RSCL35AQ6rLRACRObSJQ' target="_blank" rel="noopener noreferrer">
+                    <a href='https://www.youtube.com/channel/UCj3RSCL35AQ6rLRACRObSJQ' target="_blank" rel="noopener noreferrer" aria-label="YouTube">
                         <YouTube />
                     </a>
                 {/* <InstagramIcon />
                 <YouTube /> */}
             </div>
             <p> &copy; {date}  Nimal Padmanabhan</p>
-        </div>
+        </footer>
     )
 }
 

@@ -1,34 +1,51 @@
-/* footer.css */
-
 .footer {
-  width: 100%;
-  min-height: 250px; /* Use min-height to ensure the footer covers the content */
-  background: #21325e;
+  width: min(1120px, calc(100% - 40px));
+  margin: auto auto 0;
+  padding: 36px 0 42px;
+  border-top: 1px solid var(--border);
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
-  flex-direction: column;
-  padding-top: 10px;
-  position: relative;
-  bottom: 0;
-  margin-top: auto; /* Use auto to push the footer to the bottom */
-  /* Add more styling as needed */
+  gap: 20px;
+}
+
+.socialMedia {
+  display: flex;
+  gap: 10px;
+}
+
+.socialMedia a {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  transition: border-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.socialMedia a:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+  transform: translateY(-1px);
 }
 
 .socialMedia svg {
-  color: white;
-  margin: 0 10px; /* Adjust margin for spacing */
-  font-size: 50px; /* Adjust font size for better proportion */
-  cursor: pointer;
+  font-size: 24px;
 }
 
 .footer p {
-  color: white;
-  margin-top: 10px; /* Add margin for spacing */
+  color: var(--muted);
+  margin: 0;
 }
 
-@media only screen and (max-width: 600px) {
-  .footer svg {
-    font-size: 40px;
+@media only screen and (max-width: 620px) {
+  .footer {
+    width: min(100% - 28px, 1120px);
+    flex-direction: column;
+    align-items: flex-start;
   }
 }

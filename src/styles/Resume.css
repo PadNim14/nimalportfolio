@@ -1,5 +1,25 @@
+.resume-page .page-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
 .resume {
-    margin: 0 auto;
-    width: 40% ;
-    height: 50% ;
+  width: min(100%, 900px);
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 16px;
+}
+
+.resume canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+
+.react-pdf__Page {
+  display: flex;
+  justify-content: center;
 }

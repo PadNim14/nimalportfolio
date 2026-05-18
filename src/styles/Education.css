@@ -1,95 +1,72 @@
-/* Education.css */
-
-/* Common styles for education cards */
-.education-container {
-  max-width: 400px;
-  margin: 20px auto;
-  padding: 20px;
-  border: 1px solid #ccc;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  margin-bottom: 20px;
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
-.education-item {
-  margin-bottom: 20px;
+.education-card {
+  min-height: 320px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
 }
 
-.logo-container {
-  text-align: center;
+.education-card--purdue {
+  background: var(--surface);
 }
 
-.logo {
-  max-width: 100%;
-  height: auto;
-  margin-top: 10px;
-  border-radius: 5px; /* Add a subtle border-radius */
+.education-logo {
+  max-width: 220px;
+  max-height: 72px;
+  object-fit: contain;
+  opacity: 0.85;
 }
 
-.h1, .h2, .h3 {
-  color: #333;
+.education-card h2 {
+  margin: 8px 0 8px;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  line-height: 1.1;
 }
 
-.h2 {
-  color: #555;
+.education-card p {
+  margin: 6px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
 }
 
-.h3 {
-  text-align: left;
+.education-date {
+  color: var(--accent) !important;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.7rem;
 }
 
-.p {
-  font-weight: 400;
-  color: #777; /* Adjust the color for additional readability */
+.degree {
+  color: var(--text) !important;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 600;
 }
 
-/* Custom styles for Purdue card */
-.purdue-container {
-  max-width: 400px;
-  margin: 20px auto;
-  padding: 20px;
-  background-color: #CEB888;
-  border: 1px solid #ccc;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  margin-bottom: 20px;
+.education-card a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
 }
 
-.purdue-logo {
-  max-width: 100%;
-  height: auto;
-  margin-top: 10px;
-  border-radius: 5px;
+.education-card a:hover {
+  text-decoration: underline;
 }
 
-/* Custom styles for Georgia Tech card */
-.georgia-tech-container {
-  max-width: 400px;
-  margin: 20px auto;
-  padding: 20px;
-  border: 1px solid #ccc;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  margin-bottom: 20px;
-  background-color: #F9F6E5;
-}
-
-.georgia-tech-logo {
-  max-width: 100%;
-  height: auto;
-  margin-top: 10px;
-  border-radius: 5px;
-}
-/* Style for diploma link */
-.diploma-link a {
-  color: #007bff; /* Link color */
-  text-decoration: none; /* Remove underline */
-  font-weight: bold;
-  display: inline-block;
-  margin-top: 1px;
-  /* Add more styling as needed */
-}
-
-.diploma-link a:hover {
-  text-decoration: underline; /* Underline on hover */
+@media (max-width: 760px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
 }

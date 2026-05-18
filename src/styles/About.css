@@ -1,50 +1,111 @@
-/* Styles for the bio container */
-.about-card {
-  color: #3e497a;
-  background-color: #f2f2f2c7;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  font-size: 15px;
-  padding: 20px;
-  width: auto; /* Adjust as needed */
-  /* You can use Flexbox for better control over layout */
+.about-page {
   display: flex;
   flex-direction: column;
+  gap: 64px;
+}
+
+.split-section {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.25fr);
+  gap: 56px;
   align-items: center;
-  min-height: 100vh; /* Set the minimum height to 100% of the viewport height */
-}
-
-.bio-text {
-  max-width: 800px; /* Set a maximum width for the text content */
-  margin: 0 auto; /* Center the text horizontally within the container */
-  line-height: 1.6;
-  margin-top: 20px;
-  text-align: justify;
-}
-
-/* If you want to emphasize certain parts of the text */
-.bio-text strong {
-  font-weight: bold;
-}
-
-/* Add spacing between paragraphs on smaller screens */
-@media (max-width: 768px) {
-  .bio-text {
-    max-width: 90%; /* Adjust maximum width for smaller screens */
-  }
 }
 
 .picture-container {
-  text-align: center; /* Center the content horizontally */
-  margin-bottom: 20px; /* Add some spacing between the picture and text */
+  margin: 0;
 }
 
 .picture {
+  width: 100%;
+  aspect-ratio: 4 / 5;
   display: block;
-  border: 1px solid #3e497a;
-  border-radius: 4px;
-  padding: 5px;
-  margin: 0 auto; /* Center the picture horizontally within the container */
-  width: 100%; /* Make the picture take up the full width of the container */
-  max-width: 300px; /* Set a maximum width for the picture */
+  object-fit: cover;
+  border-radius: var(--radius);
+  filter: grayscale(10%);
+}
+
+.picture-container figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.bio h1,
+.skills-section h2 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 1.06;
+}
+
+.bio-text {
+  max-width: 680px;
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.skills-section {
+  display: grid;
+  grid-template-columns: minmax(200px, 0.7fr) minmax(0, 1.3fr);
+  gap: 40px;
+  align-items: start;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.skill-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 20px;
+}
+
+.skill-card h3 {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-list span {
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 400;
+  padding: 4px 8px;
+}
+
+@media (max-width: 860px) {
+  .split-section,
+  .skills-section {
+    grid-template-columns: 1fr;
+  }
+
+  .picture {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 620px) {
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
 }

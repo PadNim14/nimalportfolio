@@ -1,8 +1,7 @@
 import React from 'react';
-import AssociateCloudEngLogo from '../assets/gcp_ace.png'; // Replace with the actual path to your logo image
+import AssociateCloudEngLogo from '../assets/gcp_ace.png';
 import ProfessionalCloudArcLogo from '../assets/gcp_pca.png';
-import AZ900 from '../assets/az-900.png';
-import '../styles/Certifications.css'; // Import your CSS file for styling
+import '../styles/Certifications.css';
 
 function Certifications() {
     const certificationsList = [
@@ -29,26 +28,27 @@ function Certifications() {
     ];
 
     return (
-        <div className="certifications-container">
-          {certificationsList.map((certification, index) => (
-            <div key={index} className="certification-card">
-              <div className="logo-container">
+        <main className="page-shell">
+          <section className="page-heading">
+            <p className="eyebrow">Certifications</p>
+            <h1>Cloud credentials focused on architecture and operations.</h1>
+          </section>
+          <section className="certifications-container">
+            {certificationsList.map((certification) => (
+              <article key={certification.name} className="certification-card">
                 <a href={certification.link} target="_blank" rel="noopener noreferrer">
-                  <img title='View Certification' src={certification.logo} alt="Cloud Logo" className="logo" />
+                  <img title='View Certification' src={certification.logo} alt={`${certification.name} badge`} className="certification-logo" />
                 </a>
-              </div>
-              <div className="certification-info">
-                <strong>{certification.name}</strong>
-                <div>
-                  <span className="authority">{certification.authority}</span> - {certification.date}
-                </div>
-                <div className="certification-description-container">
+                <div className="certification-info">
+                  <p className="certification-date">{certification.date}</p>
+                  <h2>{certification.name}</h2>
+                  <p className="authority">{certification.authority}</p>
                   <p className="certification-description">{certification.desc}</p>
                 </div>
-              </div>
-            </div>
-          ))}
-        </div>
+              </article>
+            ))}
+          </section>
+        </main>
       );
 }
 

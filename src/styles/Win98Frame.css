@@ -1,0 +1,455 @@
+/* Classic Win98 helpers */
+.w98-raised {
+  border-top:    2px solid #ffffff;
+  border-left:   2px solid #ffffff;
+  border-right:  2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px #dfdfdf, inset -1px -1px #808080;
+}
+.w98-sunken {
+  border-top:    1px solid #808080;
+  border-left:   1px solid #808080;
+  border-right:  1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  box-shadow: inset 1px 1px #000000;
+}
+
+/* ── Desktop ─────────────────────────────────── */
+.win98-desktop {
+  position: relative;
+  min-height: 100vh;
+  background-color: #008080;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 12px 20px 40px;   /* bottom clears taskbar */
+  font-family: Tahoma, 'MS Sans Serif', Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* ── Desktop icons ──────────────────────────── */
+.win98-icons {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 1;
+}
+
+.win98-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  width: 60px;
+  cursor: default;
+  text-align: center;
+}
+
+.win98-icon-img { font-size: 30px; line-height: 1; }
+
+.win98-icon span:last-child {
+  font-size: 11px;
+  color: #fff;
+  text-shadow: 1px 1px 1px #000;
+  line-height: 1.25;
+}
+
+/* ── Window ──────────────────────────────────── */
+.win98-window {
+  width: min(920px, calc(100vw - 100px));
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  background: #c0c0c0;
+  margin-top: 8px;
+
+  border-top:    2px solid #ffffff;
+  border-left:   2px solid #ffffff;
+  border-right:  2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px #dfdfdf, inset -1px -1px #808080;
+}
+
+.win98-window--max {
+  position: fixed;
+  inset: 0;
+  bottom: 28px;
+  width: 100%;
+  height: calc(100vh - 28px);
+  margin: 0;
+  border: none;
+  box-shadow: none;
+  z-index: 100;
+}
+
+/* ── Title bar ───────────────────────────────── */
+.win98-titlebar {
+  height: 22px;
+  padding: 2px 4px;
+  background: linear-gradient(to right, #000080 0%, #1084d0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.win98-titlebar-left {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow: hidden;
+}
+
+.win98-app-icon { font-size: 13px; }
+
+.win98-window-title {
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.win98-titlebar-btns {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.win98-ctrl {
+  width: 18px;
+  height: 16px;
+  background: #c0c0c0;
+  font-size: 9px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+
+  border-top:    1px solid #ffffff;
+  border-left:   1px solid #ffffff;
+  border-right:  1px solid #000000;
+  border-bottom: 1px solid #000000;
+  box-shadow: inset 1px 1px #dfdfdf, inset -1px -1px #808080;
+}
+
+.win98-ctrl:active {
+  border-top:    1px solid #000000;
+  border-left:   1px solid #000000;
+  border-right:  1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  box-shadow: inset 1px 1px #808080;
+  padding-top: 1px;
+  padding-left: 1px;
+}
+
+.win98-ctrl--close { margin-left: 2px; }
+
+/* ── Menu bar ────────────────────────────────── */
+.win98-menubar {
+  height: 22px;
+  display: flex;
+  align-items: center;
+  padding: 0 2px;
+  background: #c0c0c0;
+  border-bottom: 1px solid #808080;
+  flex-shrink: 0;
+}
+
+.win98-menu-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  font-size: 11px;
+  font-family: inherit;
+  padding: 1px 8px;
+  cursor: pointer;
+  height: 100%;
+}
+
+.win98-menu-btn:hover,
+.win98-menu-btn:focus {
+  background: #000080;
+  color: #fff;
+  border-color: transparent;
+  outline: none;
+}
+
+/* ── Address toolbar ─────────────────────────── */
+.win98-toolbar {
+  height: 26px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 6px;
+  background: #c0c0c0;
+  border-bottom: 1px solid #808080;
+  flex-shrink: 0;
+}
+
+.win98-toolbar-label {
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.win98-address-bar {
+  flex: 1;
+  height: 18px;
+  padding: 0 4px;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: #fff;
+
+  border-top:    1px solid #808080;
+  border-left:   1px solid #808080;
+  border-right:  1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  box-shadow: inset 1px 1px #000000;
+}
+
+.win98-go-btn {
+  height: 18px;
+  padding: 0 8px;
+  font-size: 11px;
+  font-family: inherit;
+  cursor: pointer;
+  background: #c0c0c0;
+
+  border-top:    1px solid #ffffff;
+  border-left:   1px solid #ffffff;
+  border-right:  1px solid #000000;
+  border-bottom: 1px solid #000000;
+  box-shadow: inset 1px 1px #dfdfdf, inset -1px -1px #808080;
+}
+
+/* ── Content ─────────────────────────────────── */
+.win98-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: var(--bg);
+  margin: 2px 3px;
+
+  border-top:    1px solid #808080;
+  border-left:   1px solid #808080;
+  border-right:  1px solid #dfdfdf;
+  border-bottom: 1px solid #dfdfdf;
+  box-shadow: inset 1px 1px #000000;
+}
+
+.win98-content .single-page-section {
+  scroll-margin-top: 8px;
+}
+
+/* ── Status bar ──────────────────────────────── */
+.win98-statusbar {
+  height: 20px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 4px;
+  background: #c0c0c0;
+  border-top: 1px solid #808080;
+  flex-shrink: 0;
+}
+
+.win98-status-pane {
+  font-size: 11px;
+  padding: 0 6px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+
+  border-top:    1px solid #808080;
+  border-left:   1px solid #808080;
+  border-right:  1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+}
+
+/* ── Taskbar ─────────────────────────────────── */
+.win98-taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: #c0c0c0;
+  display: flex;
+  align-items: center;
+  padding: 2px 4px;
+  gap: 4px;
+  z-index: 200;
+  border-top: 2px solid #ffffff;
+  box-shadow: inset 0 1px #dfdfdf;
+}
+
+.win98-start-btn {
+  height: 22px;
+  padding: 0 10px;
+  gap: 5px;
+  display: flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: bold;
+  font-family: inherit;
+  cursor: pointer;
+  background: #c0c0c0;
+
+  border-top:    2px solid #ffffff;
+  border-left:   2px solid #ffffff;
+  border-right:  2px solid #000000;
+  border-bottom: 2px solid #000000;
+  box-shadow: inset 1px 1px #dfdfdf, inset -1px -1px #808080;
+}
+
+.win98-start-btn--pressed,
+.win98-start-btn:active {
+  border-top:    2px solid #000000;
+  border-left:   2px solid #000000;
+  border-right:  2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 1px 1px #808080;
+  padding-left: 12px;
+  padding-top: 2px;
+}
+
+.win98-taskbar-sep {
+  width: 2px;
+  height: 20px;
+  border-left:  1px solid #808080;
+  border-right: 1px solid #ffffff;
+  flex-shrink: 0;
+}
+
+.win98-taskbar-win-btn {
+  height: 22px;
+  min-width: 160px;
+  max-width: 240px;
+  padding: 0 8px;
+  font-size: 11px;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: #c0c0c0;
+
+  /* appears pressed = active window */
+  border-top:    2px solid #000000;
+  border-left:   2px solid #000000;
+  border-right:  2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: inset 1px 1px #808080;
+}
+
+.win98-tray {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 6px;
+
+  border-top:    1px solid #808080;
+  border-left:   1px solid #808080;
+  border-right:  1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  box-shadow: inset 1px 1px #000000;
+}
+
+.win98-clock {
+  font-size: 11px;
+  font-family: inherit;
+}
+
+/* ── Start menu ──────────────────────────────── */
+.win98-start-menu {
+  position: fixed;
+  bottom: 28px;
+  left: 0;
+  width: 220px;
+  background: #c0c0c0;
+  display: flex;
+  z-index: 300;
+
+  border-top:   2px solid #ffffff;
+  border-right: 2px solid #000000;
+  box-shadow: inset 1px 0 #dfdfdf;
+}
+
+.win98-start-sidebar {
+  width: 22px;
+  background: linear-gradient(to top, #0a0a82, #7f7fcf);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 13px;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.45);
+  letter-spacing: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 6px;
+  flex-shrink: 0;
+}
+
+.win98-start-items {
+  flex: 1;
+  padding: 4px 0;
+}
+
+.win98-start-heading {
+  font-size: 10px;
+  font-weight: bold;
+  color: #808080;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 12px 2px;
+  margin: 0;
+}
+
+.win98-start-opt {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-family: inherit;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.win98-start-opt:hover {
+  background: #000080;
+  color: #ffffff;
+}
+
+.win98-start-opt--active { font-weight: bold; }
+
+.win98-start-check {
+  width: 14px;
+  text-align: center;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+.win98-start-sep {
+  height: 1px;
+  background: #808080;
+  box-shadow: 0 1px #ffffff;
+  margin: 4px 12px;
+}

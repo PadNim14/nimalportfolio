@@ -1,0 +1,251 @@
+/* ── Desktop ─────────────────────────────────── */
+.ub-desktop {
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(ellipse at 28% 38%, #E95420 0%, #77216F 32%, #2C001E 65%, #130009 100%);
+  font-family: 'Ubuntu', 'Cantarell', 'Helvetica Neue', Arial, sans-serif;
+  position: relative;
+}
+
+/* ── GNOME Panel ─────────────────────────────── */
+.ub-panel {
+  height: 32px;
+  background: rgba(14, 14, 14, 0.92);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  flex-shrink: 0;
+  z-index: 50;
+}
+
+.ub-panel-left { display: flex; align-items: center; }
+
+.ub-activities {
+  background: transparent;
+  border: none;
+  color: rgba(255,255,255,0.9);
+  font-size: 0.82rem;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 150ms;
+}
+.ub-activities:hover { background: rgba(255,255,255,0.1); }
+
+.ub-logo { font-size: 14px; }
+
+.ub-panel-time {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,0.9);
+  font-size: 0.82rem;
+}
+
+.ub-panel-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,0.8);
+  font-size: 0.72rem;
+}
+
+/* ── Mode panel ──────────────────────────────── */
+.ub-mode-panel {
+  position: absolute;
+  top: 32px;
+  left: 8px;
+  width: 176px;
+  background: #2D2D2D;
+  border: 1px solid #444;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.55);
+  padding: 4px 0;
+  z-index: 200;
+}
+
+.ub-mode-heading {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 4px 12px 2px;
+  margin: 0;
+}
+
+.ub-mode-opt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 12px;
+  background: transparent;
+  border: none;
+  color: #ddd;
+  font-size: 0.82rem;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 120ms;
+}
+.ub-mode-opt:hover          { background: #E95420; color: #fff; }
+.ub-mode-opt.active         { color: #E95420; font-weight: 700; }
+.ub-mode-opt.active:hover   { color: #fff; }
+
+/* ── Workspace (dock + window) ───────────────── */
+.ub-workspace {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* ── Unity dock ──────────────────────────────── */
+.ub-dock {
+  width: 58px;
+  background: rgba(0,0,0,0.48);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ub-dock-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background 140ms, transform 140ms;
+}
+.ub-dock-icon:hover       { background: rgba(255,255,255,0.14); transform: scale(1.1); }
+.ub-dock-icon--top        { margin-bottom: 2px; }
+
+.ub-dock-sep {
+  width: 32px;
+  height: 1px;
+  background: rgba(255,255,255,0.14);
+  margin: 2px 0;
+}
+
+/* ── Firefox window ──────────────────────────── */
+.ub-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin: 10px 10px 10px 6px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 20px 64px rgba(0,0,0,0.65);
+}
+
+/* CSD title bar */
+.ub-titlebar {
+  height: 38px;
+  background: #2D2D2D;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.ub-wm-btns { display: flex; gap: 6px; flex-shrink: 0; }
+
+.ub-wm-btn {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #4A4A4A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7px;
+  color: transparent;
+  cursor: pointer;
+  transition: background 140ms;
+  border: none;
+  padding: 0;
+}
+.ub-wm-btn:hover       { color: rgba(255,255,255,0.75); }
+.ub-wm-close           { background: #BF4040; }
+.ub-wm-close:hover     { background: #E04040; color: #fff; }
+
+.ub-tabs { flex: 1; display: flex; align-items: center; overflow: hidden; }
+
+.ub-tab {
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.76rem;
+  color: #bbb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 280px;
+}
+.ub-tab--active { background: rgba(255,255,255,0.1); color: #fff; }
+
+.ub-hamburger { color: #aaa; font-size: 1.1rem; cursor: pointer; flex-shrink: 0; }
+
+/* Navigation bar */
+.ub-navrow {
+  height: 36px;
+  background: #3A3A3A;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.ub-nav-btn {
+  width: 28px;
+  height: 26px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #aaa;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ub-nav-btn:hover { background: rgba(255,255,255,0.1); color: #fff; }
+
+.ub-url-bar {
+  flex: 1;
+  height: 26px;
+  border-radius: 6px;
+  background: #1E1E1E;
+  border: 1px solid #555;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  font-size: 0.8rem;
+  color: #ddd;
+}
+
+/* Content */
+.ub-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: var(--bg);
+}
+.ub-content .hero                  { min-height: unset; padding: 40px 0 48px; }
+.ub-content .single-page-section   { scroll-margin-top: 8px; }

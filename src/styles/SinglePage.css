@@ -1,0 +1,7 @@
+.single-page-section {
+  scroll-margin-top: 80px;
+}
+
+.single-page-section + .single-page-section {
+  border-top: 1px solid var(--border);
+}

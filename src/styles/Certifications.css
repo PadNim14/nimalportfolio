@@ -1,35 +1,72 @@
-/* Certifications.css */
-
 .certifications-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .certification-card {
-  max-width: 320px;
-  margin: 20px;
-  border: 1px solid #ccc;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
   overflow: hidden;
 }
 
-.logo-container {
-  text-align: center;
+.certification-card a {
+  display: block;
+  background: var(--surface-muted);
+  transition: opacity 180ms ease;
 }
 
-.logo {
+.certification-card a:hover {
+  opacity: 0.85;
+}
+
+.certification-logo {
   width: 100%;
-  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  display: block;
+  padding: 28px;
+  filter: grayscale(15%);
 }
 
 .certification-info {
-  padding: 15px;
+  padding: 20px 22px;
+  border-top: 1px solid var(--border);
+}
+
+.certification-info h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.certification-date {
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.authority {
+  margin: 8px 0 10px;
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
 .certification-description {
-  color: #555;
-  font-style: italic;
-  text-align: left;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .certifications-container {
+    grid-template-columns: 1fr;
+  }
 }
