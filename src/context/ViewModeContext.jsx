@@ -1,7 +1,7 @@
 import { createContext, useContext, useState, useCallback } from 'react';
 
 const STORAGE_KEY = 'portfolioViewMode';
-const DEFAULT_MODE = 'winxp';
+const DEFAULT_MODE = 'default';
 
 const ViewModeContext = createContext(null);
 

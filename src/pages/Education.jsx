@@ -15,11 +15,10 @@ function Education() {
                 <article className="education-card">
                     <img src={GeorgiaTechLogo} alt="Georgia Tech Logo" className="education-logo" />
                     <div>
-                        <p className="education-date">Expected Dec 2026</p>
+                        <p className="education-date">Dec 2026</p>
                         <h2>Georgia Institute of Technology</h2>
                         <p className="degree">M.S. Computer Science</p>
                         <p>Specialization: Artificial Intelligence</p>
-                        <p>Part-time graduate program for working professionals.</p>
                     </div>
                 </article>
 

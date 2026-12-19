@@ -1,0 +1,79 @@
+{
+  "hash": "797c20ee",
+  "configHash": "954cbd0e",
+  "lockfileHash": "80d68880",
+  "browserHash": "5c0d2d80",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "a2bd4075",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "e70aaeac",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "581c9a99",
+      "needsInterop": false
+    },
+    "@material-ui/icons/LinkedIn": {
+      "src": "../../node_modules/@material-ui/icons/LinkedIn.js",
+      "file": "@material-ui_icons_LinkedIn.js",
+      "fileHash": "3e6de2a6",
+      "needsInterop": true
+    },
+    "@material-ui/icons/GitHub": {
+      "src": "../../node_modules/@material-ui/icons/GitHub.js",
+      "file": "@material-ui_icons_GitHub.js",
+      "fileHash": "2c8b04cd",
+      "needsInterop": true
+    },
+    "@material-ui/icons/Email": {
+      "src": "../../node_modules/@material-ui/icons/Email.js",
+      "file": "@material-ui_icons_Email.js",
+      "fileHash": "55b8cea7",
+      "needsInterop": true
+    },
+    "@material-ui/icons": {
+      "src": "../../node_modules/@material-ui/icons/esm/index.js",
+      "file": "@material-ui_icons.js",
+      "fileHash": "88ea679c",
+      "needsInterop": false
+    },
+    "@material-ui/icons/Reorder": {
+      "src": "../../node_modules/@material-ui/icons/Reorder.js",
+      "file": "@material-ui_icons_Reorder.js",
+      "fileHash": "73705042",
+      "needsInterop": true
+    },
+    "react-pdf": {
+      "src": "../../node_modules/react-pdf/dist/esm/entry.js",
+      "file": "react-pdf.js",
+      "fileHash": "c3cf7ca7",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-S7EBRBHV": {
+      "file": "chunk-S7EBRBHV.js"
+    },
+    "chunk-OFUKOWH4": {
+      "file": "chunk-OFUKOWH4.js"
+    },
+    "chunk-XGM3WSFD": {
+      "file": "chunk-XGM3WSFD.js"
+    },
+    "chunk-LSM4E27W": {
+      "file": "chunk-LSM4E27W.js"
+    },
+    "chunk-NW37BSAP": {
+      "file": "chunk-NW37BSAP.js"
+    }
+  }
+}

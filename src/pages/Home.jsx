@@ -14,9 +14,10 @@ function Home() {
                     <h1>Nimal Padmanabhan</h1>
                     <p className='hero-summary'>
                         I build reliable web platforms, data workflows, and AI-assisted engineering systems for regulated enterprise environments.
+                         I'm passionate about building scalable systems, continuously learning in new domains, and leveraging AI to solve real-world problems. I am open to new challenges and opportunities in full-stack development, security, and AI/ML.
                     </p>
                     <div className='hero-actions' aria-label='Primary links'>
-                        <a href='/nimalportfolio/resume'>Resume</a>
+                        <Link to='/#resume'>Resume</Link>
                         <Link to='/#projects'>Projects</Link>
                         <a href='https://www.linkedin.com/in/nimal-padmanabhan/' target='_blank' rel='noopener noreferrer'>LinkedIn</a>
                         <a href='https://github.com/PadNim14' target='_blank' rel='noopener noreferrer'>GitHub</a>
